@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Page\</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <canvas class="webgl"></canvas>
+    
+    <a href="./index.html" class="logo">
+        <img src="./textures/pfp.png" width="500px" alt="Home">
+    </a>
+    <div class="content-container">
+        <h1 style="align-self: flex-center; font-size: clamp(3rem, 8vw, 7rem); font-weight: 800; letter-spacing: -0.07em; line-height: 0.9; padding-right: 10%;">
+            Master<br />Website
+        </h1>
+        
+        <section class="section" style=" align-items: stretch; padding-left: 6%; padding-right: 16%; min-height: 100vh;">
+            
+            <h1 style="align-self: flex-start; font-size: clamp(2rem, 6vw, 5rem); font-weight: 800; letter-spacing: -0.07em; margin-bottom: 2rem;">
+                <br />A list of all my games<br />(and websites)!
+            </h1>
+
+
+            <div id="site-grid" class="site-grid">
+                <p id="loading">Loading sites...</p>
+            </div>
+
+            <p id="error-message" class="error-message" hidden></p>
+
+            
+            <section class="section" style="min-height: 50vh;">
+                <br /><br /><br /><br /><div style="display: flex; justify-content: space-between; width: 35%; pointer-events: all; font-size: x-large;">
+                    <a id="home-link" href="./index.html" class="link">
+                        ← Back home
+                    </a>
+                </div>
+            </section>
+        </section>
+    </div>
+    
+    <canvas class="webgl-foreground"></canvas>
+    <script type="module" src="./links.js"></script>
+</body>
+</html>
