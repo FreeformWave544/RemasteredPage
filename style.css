@@ -135,9 +135,11 @@ html
 .site-grid {
     padding-top: 800px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: stretch;
+    align-items: center;
     gap: 30px;
-    width: 75%;
+    width: 100%;
+    max-width: 1200px;
     margin: 50px auto;
 }

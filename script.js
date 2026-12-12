@@ -113,6 +113,7 @@ const clock = new THREE.Timer()
 
 camera.position.z = 1.5
 
+let parallaxSpeed = 1.0
 const timer = setInterval(() => {
     if (parallaxSpeed < 1.0) {
         parallaxSpeed += 0.1;
@@ -123,7 +124,28 @@ const timer = setInterval(() => {
     
 }, 150);
 
-let parallaxSpeed = 1.0
+const objectsDistance = 4
+const particlesCount = 200
+const positions = new Float32Array(particlesCount * 3)
+
+for (let i = 0; i < particlesCount; i++) {
+    positions[i * 3] = (Math.random() - 0.5) * 10
+    positions[i * 3 + 1] = objectsDistance * 0.5 - Math.random() * objectsDistance
+    positions[i * 3 + 2] = (Math.random() - 0.5) * 10
+}
+
+const particlesGeometry = new THREE.BufferGeometry()
+particlesGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3))
+
+const particlesMaterial = new THREE.PointsMaterial({
+    color: '#00aeff',
+    sizeAttenuation: true,
+    size: 0.03
+})
+
+const particles = new THREE.Points(particlesGeometry, particlesMaterial)
+scene.add(particles)
+
 const tick = (timestamp) =>
 {
     clock.update(timestamp)
@@ -178,7 +200,7 @@ window.addEventListener('mousedown', async () => {
       plane.scale.z *= 0.8
       console.log(i)
     }
-    await delay(3)
+    await delay(2.5)
   }
   window.location.href="/links.html"
 })

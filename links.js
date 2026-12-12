@@ -44,7 +44,7 @@ const mesh3 = new THREE.Mesh(
 
 mesh1.position.set(2, 0, 0)
 mesh2.position.set(-2, -objectsDistance, 0)
-mesh3.position.set(2, -objectsDistance * 2, 0)
+mesh3.position.set(2, -objectsDistance * 2.8, 0)
 
 const sectionMeshes = [mesh1, mesh2, mesh3]
 
