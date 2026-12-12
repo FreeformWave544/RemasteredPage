@@ -185,9 +185,9 @@ const tick = (timestamp) => {
     const parallaxX = cursor.x * 0.5
     const parallaxY = -cursor.y * 0.5
 
-    cameraGroup.position.x += (parallaxX - cameraGroup.position.x) * 0.1 * delta
+    cameraGroup.position.x += (parallaxX - cameraGroup.position.x) * 0.3 * delta
 
-    cameraGroup.position.y += (parallaxY - cameraGroup.position.y) * 0.1 * delta
+    cameraGroup.position.y += (parallaxY - cameraGroup.position.y) * 0.5 * delta
 
     for (const mesh of sectionMeshes) {
         mesh.rotation.x += delta * 0.1

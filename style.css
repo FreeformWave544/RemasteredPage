@@ -143,3 +143,15 @@ html
     max-width: 1200px;
     margin: 50px auto;
 }
+
+.EightyEightBiThirtyOne {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.EightyEightBiThirtyOne img {
+    width: 880px;
+    height: 310px;
+}
