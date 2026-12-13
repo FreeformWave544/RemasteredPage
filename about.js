@@ -37,18 +37,12 @@ const mesh2 = new THREE.Mesh(
     material
 )
 
-const mesh3 = new THREE.Mesh(
-    new THREE.TorusKnotGeometry(0.8, 0.35, 100, 16),
-    material
-)
-
 mesh1.position.set(2, 0, 0)
 mesh2.position.set(-4, -objectsDistance, 0)
-mesh3.position.set(2, -objectsDistance * 3.2, 0)
 
-const sectionMeshes = [mesh1, mesh2, mesh3]
+const sectionMeshes = [mesh1, mesh2]
 
-foregroundScene.add(mesh1, mesh2, mesh3)
+foregroundScene.add(mesh1, mesh2)
 
 const directionalLight = new THREE.DirectionalLight('#ffffff', 3)
 directionalLight.position.set(1, 1, 0)

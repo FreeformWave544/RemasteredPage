@@ -31,6 +31,20 @@ ul {
     font-size: 70px;
 }
 
+.blog {
+    background-image: 
+    radial-gradient(2px 2px at 20px 30px, #83c6e0, transparent),
+    radial-gradient(1.5px 1.5px at 40px 70px, #29daf1, transparent),
+    radial-gradient(1px 1px at 90px 40px, #7dacf3, transparent);
+  background-size: 
+    200px 200px,
+    150px 150px,
+    100px 100px;
+  background-repeat: repeat;
+
+}
+
+
 canvas { z-index: -1; }
 
 body {
