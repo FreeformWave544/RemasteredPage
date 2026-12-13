@@ -27,8 +27,9 @@ p {
 }
 
 ul {
-    padding: 100px;
-    font-size: 70px;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 30px;
 }
 
 .blog {

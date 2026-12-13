@@ -53,7 +53,7 @@ const positions = new Float32Array(particlesCount * 3)
 
 for (let i = 0; i < particlesCount; i++) {
     positions[i * 3] = (Math.random() - 0.5) * 10
-    positions[i * 3 + 1] = objectsDistance * 0.5 - Math.random() * objectsDistance * 6
+    positions[i * 3 + 1] = objectsDistance * 0.5 - Math.random() * objectsDistance * 6.2
     positions[i * 3 + 2] = (Math.random() - 0.5) * 10
 }
 

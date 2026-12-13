@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Page</title>
+    <link rel="stylesheet" href="./about.css">
+</head>
+<body>
+    <canvas class="webgl"></canvas>
+    
+    <div id="navbar"></div>
+
+    <a href="./index.html" class="logo">
+        <img src="./textures/pfp.png" width="500px" alt="Home">
+    </a>
+    <div class="content-container">
+        <h1 style="align-self: flex-center; font-size: clamp(3rem, 8vw, 7rem); font-weight: 800; letter-spacing: -0.07em; line-height: 0.9; padding-right: 10%;">
+            Features
+        </h1>
+        
+        <section class="section" style=" align-items: stretch; padding-left: 6%; padding-right: 16%; min-height: 100vh;">
+            <br />
+            <div>
+                <div style="display: block; background-color: #0b0c10; padding: 15px; padding-bottom: 30px; border-radius: 15px; color: aquamarine;" class="blog">
+                    <p>
+                        I have many features.<br />
+                    <br />
+                        For Coding:<br />
+                        <ul>
+                            <li>Extensive Computer Knowledge</li>
+                            <li>Passion for Anything Computer Related</li>
+                            <li>HTML</li>
+                            <li>CSS</li><br />
+                            <li>JS</li>
+                            <ul><li>Three.JS</li></ul>
+                            <li>Python</li><br />
+                            <li>Godot</li>
+                            <ul><li>GD Script</li><li>Shaders</li></ul>
+                        </ul><br />
+                        <p>For Photography/Videography:</p>
+                        <ul>
+                            <li><a href="https://www.youtube.com/playlist?list=PLJ0_CKh18U7k">A camera as old as I</a> (Nikon D3200)</li>
+                            <li>Phone</li>
+                            <li>Old Tripod (Compatible with Nikon D3200): With Missing Part - Unusable Rn.</li>
+                            <li>Cheap Tripod (Compatible with Phone)/Selfie Stick</li>
+                            <li>DaVinci Resolve (Free)</li><br />
+                            <li>Adobe</li>
+                            <ul><li>Premiere Pro</li><li>Premiere Rush</li><li>Photoshop</li><li>Lightroom</li></ul>
+                        </ul>
+                    </p>
+                </div>
+            </div>
+
+            <p id="error-message" class="error-message" hidden></p>
+            <br />
+            <div id="EightyEightBiThirtyOne" class="EightyEightBiThirtyOne">
+                <a id="biButton" target="_blank" style="transform: translateY(-48px);" onclick='document.getElementById("biButton").style.setProperty("transform", "scale(1.2)"); navigator.clipboard.writeText("<a href=\"https://alex.johnson7.co.uk\"><img src=\"https://alex.johnson7.co.uk/buttons/freeformwave.gif\" alt=\"FreeformWave\"></a>");'>
+                    <img src="https://alex.johnson7.co.uk/buttons/freeformwave.gif" alt="FreeformWave">
+                </a>
+                <a href="https://www.trulle123.se" target="_blank"><img src="https://www.trulle123.se/88x31.png" alt="Trulle123" /></a>
+                <a id="mybutton" href="https://freddieyershon.co.uk" target="_blank"><img src="https://freddieyershon.co.uk/assets/buttons/freddie-v4.svg"></a>
+            </div>
+            
+            <section class="section" style="min-height: 50vh;">
+                <br/><div style="display: flex; justify-content: space-between; width: 35%; pointer-events: all; font-size: x-large;">
+                    <a id="home-link" href="./links.html" class="link">
+                        ← Back home
+                    </a>
+                </div>
+            </section>
+        </section>
+    </div>
+    
+    <canvas class="webgl-foreground"></canvas>
+    <script type="module" src="./about.js"></script>
+</body>
+</html>
