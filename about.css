@@ -26,17 +26,24 @@ ul {
 
 .photo-box {
     display: flex;
-    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch;
     justify-content: center;
     background-color: #ec3750;
     border-radius: 20px;
     border: 3px solid #29daf1;
+    width: 100%;
 }
 
 .photo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     width: 500px;
     background-color: #21054dc9;
-    padding: 15px
+    padding: 15px;
 }
 
 .photo-title {
@@ -44,9 +51,10 @@ ul {
 }
 
 .photo-image {
+    max-height: 400px;
     padding: 5px;
     margin: 15px;
-    width: 450px;
+    max-width: 450px;
     align-self: center;
     border: 1px solid #2c3ab6;
 }
@@ -58,6 +66,11 @@ ul {
 .photo-description :any-link {
     font-size: 20px;
     padding-bottom: 30px;
+}
+
+.photo-date {
+    font-size: 15px;
+    font-style: italic;
 }
 
 
