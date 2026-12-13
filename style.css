@@ -152,6 +152,11 @@ html
 }
 
 .EightyEightBiThirtyOne img {
-    width: 880px;
-    height: 310px;
+    transition: transform 1.2s cubic-bezier(0.075, 0.82, 0.165, 1);
+    width: 176px;
+    height: 62px;
+}
+
+.EightyEightBiThirtyOne img:hover {
+    transform: translateY(-20px) scale(1.1);
 }
