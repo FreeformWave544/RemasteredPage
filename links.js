@@ -43,7 +43,7 @@ const mesh3 = new THREE.Mesh(
 )
 
 mesh1.position.set(2, 0, 0)
-mesh2.position.set(-2, -objectsDistance, 0)
+mesh2.position.set(-4, -objectsDistance, 0)
 mesh3.position.set(2, -objectsDistance * 3.2, 0)
 
 const sectionMeshes = [mesh1, mesh2, mesh3]
@@ -282,3 +282,27 @@ async function loadsites() {
 }
 
 loadsites()
+
+fetch(`${window.location.pathname.includes('/pages/') ? '../' : './'}components/navbar.html`)
+    .then(response => response.text()).then(html => {
+        if (document.getElementById('menuToggle') === null) { document.querySelector('#navbar').innerHTML = html; }
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("active");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });
+        navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.textContent = "☰";
+            });
+        });
+        window.matchMedia("(min-width: 769px)").addEventListener("change", () => {
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.textContent = "☰";
+        });
+});
