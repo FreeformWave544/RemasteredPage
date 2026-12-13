@@ -8,15 +8,6 @@ html {
     color: #ec3750;
 }
 
-:any-link {
-    font-size: 50px;
-    color: #2c3ab6;
-    text-decoration: underline dotted darkgoldenrod;
-}
-:any-link:hover {
-    color: rgb(95, 69, 2);
-    text-decoration: underline solid #5564e4;
-}
 
 .content-container {
     text-align: center;
@@ -32,19 +23,67 @@ ul {
     font-size: 30px;
 }
 
+
+.photo-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ec3750;
+    border-radius: 20px;
+    border: 3px solid #29daf1;
+}
+
+.photo {
+    width: 500px;
+    background-color: #21054dc9;
+    padding: 15px
+}
+
+.photo-title {
+    font-size: 70px;
+}
+
+.photo-image {
+    padding: 5px;
+    margin: 15px;
+    width: 450px;
+    align-self: center;
+    border: 1px solid #2c3ab6;
+}
+
+.photo-description {
+    font-size: 20px;
+}
+
+.photo-description :any-link {
+    font-size: 20px;
+    padding-bottom: 30px;
+}
+
+
 .blog {
     background-image: 
     radial-gradient(2px 2px at 20px 30px, #83c6e0, transparent),
     radial-gradient(1.5px 1.5px at 40px 70px, #29daf1, transparent),
     radial-gradient(1px 1px at 90px 40px, #7dacf3, transparent);
-  background-size: 
+    background-size: 
     200px 200px,
     150px 150px,
     100px 100px;
-  background-repeat: repeat;
-
+    background-repeat: repeat;
+    
 }
 
+
+:any-link {
+    font-size: 50px;
+    color: #2c3ab6;
+    text-decoration: underline dotted darkgoldenrod;
+}
+:any-link:hover {
+    color: rgb(95, 69, 2);
+    text-decoration: underline solid #5564e4;
+}
 
 canvas { z-index: -1; }
 
