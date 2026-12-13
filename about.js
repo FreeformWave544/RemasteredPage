@@ -195,26 +195,12 @@ const tick = (timestamp) => {
 
 tick()
 
-fetch(`${window.location.pathname.includes('/pages/') ? '../' : './'}components/navbar.html`)
+fetch(`./components/navbar.html`)
     .then(response => response.text()).then(html => {
-        if (document.getElementById('menuToggle') === null) { document.querySelector('#navbar').innerHTML = html; }
-        const menuToggle = document.getElementById("menuToggle");
-        const navLinks = document.getElementById("navLinks");
-        menuToggle.addEventListener("click", () => {
-            const isOpen = navLinks.classList.toggle("active");
-            menuToggle.setAttribute("aria-expanded", isOpen);
-            menuToggle.textContent = isOpen ? "✕" : "☰";
-        });
-        navLinks.querySelectorAll("a").forEach(link => {
-            link.addEventListener("click", () => {
-                navLinks.classList.remove("active");
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.textContent = "☰";
-            });
-        });
-        window.matchMedia("(min-width: 769px)").addEventListener("change", () => {
-            navLinks.classList.remove("active");
-            menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.textContent = "☰";
-        });
+        if (document.getElementById('nav-links') === null) { document.querySelector('#navbar').innerHTML = html; }
+});
+
+fetch(`./components/EightyEightBiThirtyOne.html`)
+    .then(response => response.text()).then(html => {
+        if (document.getElementById('biButton') === null) { document.querySelector('#EightyEightBiThirtyOne').innerHTML = html; }
 });

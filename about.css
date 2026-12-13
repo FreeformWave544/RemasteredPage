@@ -57,10 +57,11 @@ ul {
     max-width: 450px;
     align-self: center;
     border: 1px solid #2c3ab6;
-    transition: transform 0.4s ease-in-out;
+    transition: transform 0.4s ease-in-out, filter 0.4s ease-in-out;
 }
 
 .photo-image:hover {
+    filter: saturate(120%) sepia(1%);
     transform: scale(1.08);
 }
 
