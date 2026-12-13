@@ -9,6 +9,11 @@ export default defineConfig({
             input: {
                 index: resolve(__dirname, 'index.html'),
                 links: resolve(__dirname, 'links.html'),
+                photos: resolve(__dirname, 'photos.html'),
+                features: resolve(__dirname, 'features.html'),
+                about: resolve(__dirname, 'about.html'),
+                navbar: resolve(__dirname, 'components/navbar.html'),
+                EightyEightBiThirtyOne: resolve(__dirname, 'components/EightyEightBiThirtyOne.html')
             }
         }
     }
