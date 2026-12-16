@@ -42,9 +42,9 @@ const mesh3 = new THREE.Mesh(
     material
 )
 
-mesh1.position.set(2, 0, 0)
+mesh1.position.set(2, -0.5, 0)
 mesh2.position.set(-4, -objectsDistance, 0)
-mesh3.position.set(2, -objectsDistance * 3.2, 0)
+mesh3.position.set(2.5, -objectsDistance * 3.3, 0)
 
 const sectionMeshes = [mesh1, mesh2, mesh3]
 
